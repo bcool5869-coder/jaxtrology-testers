@@ -183,7 +183,7 @@
     "id": "tom",
     "platform": "web",
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
-    "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
+    "goal": "Make a birth chart for a made-up person (born 15 Aug 1995, 06:30, Pune) and find the current dasha, in under two minutes.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
     "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
@@ -192,7 +192,7 @@
     "id": "amelie",
     "platform": "web",
     "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
-    "goal": "Understand the main offer and compare the options before deciding.",
+    "goal": "Make a birth chart (born 2 Feb 1990, 23:10, Lyon) and read the planets, strengths and readings tabs; report anything hard to read in dark mode.",
     "locale": "fr-FR",
     "geo": [45.764, 4.8357],
     "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
@@ -201,7 +201,7 @@
     "id": "lena",
     "platform": "web",
     "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
-    "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
+    "goal": "Make a birth chart (born 9 Sep 1972, 14:00, Berlin), then read every tab of the chart fully, including the long Extended tab, and check that nothing moves on its own.",
     "locale": "de-DE",
     "geo": [52.52, 13.405],
     "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
@@ -210,9 +210,45 @@
     "id": "arjun",
     "platform": "web",
     "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
-    "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
+    "goal": "Make a birth chart as fast as possible (born 1 Jan 2005, 09:00, Bengaluru), then try the Match and Transit pages from the menu; report what slows him down.",
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "priya",
+    "platform": "web",
+    "profile": "Retired teacher, 63, reads Hindi, uses an iPad Mini held upright, careful.",
+    "goal": "Switch the app to Hindi, make a birth chart (born 26 Jan 1960, 05:45, Varanasi) and read the dasha and readings in Hindi; report any text left in English or cut off.",
+    "locale": "hi-IN",
+    "geo": [25.3176, 82.9739],
+    "device": {"name": "iPad Mini, Safari (WebKit)", "emulate": "iPad Mini", "theme": "light"}
+  },
+  {
+    "id": "dev",
+    "platform": "web",
+    "profile": "Software engineer, 29, uses a Galaxy Tab S9 in landscape on a sofa, dark mode.",
+    "goal": "Make a birth chart (born 3 Mar 1996, 18:20, Hyderabad) and see how the chart, dasha and Extended tabs use the wide screen; report wasted space or squeezed tables.",
+    "locale": "en-IN",
+    "geo": [17.385, 78.4867],
+    "device": {"name": "Galaxy Tab S9 landscape, Chrome (Chromium)", "emulate": "Galaxy Tab S9 landscape", "theme": "dark"}
+  },
+  {
+    "id": "sameer",
+    "platform": "web",
+    "profile": "Shopkeeper, 41, turns his iPhone sideways to see tables, in a hurry.",
+    "goal": "Make a birth chart (born 12 Jun 1984, 11:00, Ahmedabad) and use the KP and Muhurta pages with the phone sideways; report content hidden under fixed bars.",
+    "locale": "en-IN",
+    "geo": [23.0225, 72.5714],
+    "device": {"name": "iPhone 15 landscape, Safari (WebKit)", "emulate": "iPhone 15 landscape", "theme": "light"}
+  },
+  {
+    "id": "meera",
+    "platform": "web",
+    "profile": "College student, 19, reads Hindi, Galaxy A55, dark mode, increased contrast.",
+    "goal": "Switch to Hindi, make a birth chart (born 20 Oct 2006, 07:15, Jaipur) and open every tab of the chart; report anything unreadable, overlapping or too small to tap.",
+    "locale": "hi-IN",
+    "geo": [26.9124, 75.7873],
+    "device": {"name": "Galaxy A55, Chrome (Chromium)", "emulate": "Galaxy A55", "theme": "dark", "increase_contrast": true}
   }
 ]
